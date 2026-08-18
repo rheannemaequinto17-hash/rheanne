@@ -1,0 +1,49 @@
+import math
+
+
+# Activity 2: Part A
+
+print ("\nSubtractive Cancellation")
+
+# Given Equation
+# x**2+3000x+1=0
+
+a=1
+b=3000
+c=1
+
+# tTrue values (using math.sqrt for high precision)
+disc=math.sqrt(b*b-4*a*c)
+x1_true=(-b+disc)/(2*a)
+x2_true=(-b-disc)/(2*a)
+
+# Standard Formula
+x1_std= (-b+disc)/(2*a)
+x2_std= (-b-disc)/(2*a)
+
+# Reformulated Formula
+x1_ref= -2*c/(b+disc)
+x2_ref= c/(a*x1_ref)
+
+# Relative Error
+err1=abs((x1_std-x1_true)/x1_true)
+err2=abs((x2_std-x2_true)/x2_true)
+
+print("\ntrue roots:")
+print("x1=",x1_true)
+print("x2=",x2_true)
+
+print("standard formula:")
+print("x1=",x1_std)
+print("x2=",x2_std)
+
+print("Reformulated:")
+print("x1=",x1_ref)
+print("x2=",x2_ref)
+
+print("Relative eroors:")
+print("x1=",err1)
+print("x2=",err2)
+
+
+
